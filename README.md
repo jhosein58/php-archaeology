@@ -1,10 +1,6 @@
-# php-archaeology
+Preserved untouched — typos, stubs, half-finished ideas, and all.
 
-Digital fossils from my early PHP days. Written by hand, no AI, no git.
-
-Everything inside is preserved untouched — typos, stubs, odd ideas, and all.
-
-## Map
+## Exhibits
 
 - `01-custom-framework/` — Four iterations (`v1`–`v4`) of a hand-rolled MVC framework.
 - `02-lava-framework/` — PHP, WebSockets, and a tiny custom Virtual DOM with a JS obfuscator (`pack`, `v1`, `v1.5`, `v1.6-ekco`, `workspace-lava`).
