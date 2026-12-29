@@ -1,0 +1,10 @@
+{
+    "version": 1.0,
+    "packageName": "Nebu\/HelloWorld",
+    "psr-4": {
+        "HelloWorld\\": "src\/HelloWorld"
+    },
+    "require": [
+        "hehe"
+    ]
+}

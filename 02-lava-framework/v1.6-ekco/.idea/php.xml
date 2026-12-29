@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="MessDetectorOptionsConfiguration">
+    <option name="transferred" value="true" />
+  </component>
+  <component name="PHPCSFixerOptionsConfiguration">
+    <option name="transferred" value="true" />
+  </component>
+  <component name="PHPCodeSnifferOptionsConfiguration">
+    <option name="highlightLevel" value="WARNING" />
+    <option name="transferred" value="true" />
+  </component>
+  <component name="PhpIncludePathManager">
+    <include_path>
+      <path value="$PROJECT_DIR$/engine/vendor/composer" />
+      <path value="$PROJECT_DIR$/engine/vendor/firebase/php-jwt" />
+      <path value="$PROJECT_DIR$/engine/vendor/rmccue/requests" />
+      <path value="$PROJECT_DIR$/engine/vendor/ralouphie/getallheaders" />
+      <path value="$PROJECT_DIR$/engine/vendor/cboden/ratchet" />
+      <path value="$PROJECT_DIR$/engine/vendor/symfony/deprecation-contracts" />
+      <path value="$PROJECT_DIR$/engine/vendor/symfony/http-foundation" />
+      <path value="$PROJECT_DIR$/engine/vendor/symfony/polyfill-mbstring" />
+      <path value="$PROJECT_DIR$/engine/vendor/react/cache" />
+      <path value="$PROJECT_DIR$/engine/vendor/symfony/polyfill-php83" />
+      <path value="$PROJECT_DIR$/engine/vendor/react/dns" />
+      <path value="$PROJECT_DIR$/engine/vendor/symfony/routing" />
+      <path value="$PROJECT_DIR$/engine/vendor/psr/http-factory" />
+      <path value="$PROJECT_DIR$/engine/vendor/react/event-loop" />
+      <path value="$PROJECT_DIR$/engine/vendor/psr/http-message" />
+      <path value="$PROJECT_DIR$/engine/vendor/react/promise" />
+      <path value="$PROJECT_DIR$/engine/vendor/react/socket" />
+      <path value="$PROJECT_DIR$/engine/vendor/react/stream" />
+      <path value="$PROJECT_DIR$/engine/vendor/evenement/evenement" />
+      <path value="$PROJECT_DIR$/engine/vendor/ratchet/rfc6455" />
+      <path value="$PROJECT_DIR$/engine/vendor/guzzlehttp/psr7" />
+      <path value="$PROJECT_DIR$/Lava/vendor/psr/http-factory" />
+      <path value="$PROJECT_DIR$/Lava/vendor/psr/http-message" />
+      <path value="$PROJECT_DIR$/Lava/vendor/react/cache" />
+      <path value="$PROJECT_DIR$/Lava/vendor/react/dns" />
+      <path value="$PROJECT_DIR$/Lava/vendor/react/event-loop" />
+      <path value="$PROJECT_DIR$/Lava/vendor/react/promise" />
+      <path value="$PROJECT_DIR$/Lava/vendor/react/socket" />
+      <path value="$PROJECT_DIR$/Lava/vendor/composer" />
+      <path value="$PROJECT_DIR$/Lava/vendor/react/stream" />
+      <path value="$PROJECT_DIR$/Lava/vendor/cboden/ratchet" />
+      <path value="$PROJECT_DIR$/Lava/vendor/rmccue/requests" />
+      <path value="$PROJECT_DIR$/Lava/vendor/ratchet/rfc6455" />
+      <path value="$PROJECT_DIR$/Lava/vendor/symfony/deprecation-contracts" />
+      <path value="$PROJECT_DIR$/Lava/vendor/symfony/http-foundation" />
+      <path value="$PROJECT_DIR$/Lava/vendor/symfony/polyfill-mbstring" />
+      <path value="$PROJECT_DIR$/Lava/vendor/symfony/polyfill-php83" />
+      <path value="$PROJECT_DIR$/Lava/vendor/symfony/routing" />
+      <path value="$PROJECT_DIR$/Lava/vendor/firebase/php-jwt" />
+      <path value="$PROJECT_DIR$/Lava/vendor/evenement/evenement" />
+      <path value="$PROJECT_DIR$/Lava/vendor/ralouphie/getallheaders" />
+      <path value="$PROJECT_DIR$/Lava/vendor/guzzlehttp/psr7" />
+    </include_path>
+  </component>
+  <component name="PhpProjectSharedConfiguration" php_language_level="8.2">
+    <option name="suggestChangeDefaultLanguageLevel" value="false" />
+  </component>
+  <component name="PhpStanOptionsConfiguration">
+    <option name="transferred" value="true" />
+  </component>
+  <component name="PhpUnit">
+    <phpunit_settings>
+      <PhpUnitSettings custom_loader_path="$PROJECT_DIR$/engine/vendor/autoload.php" />
+    </phpunit_settings>
+  </component>
+  <component name="PsalmOptionsConfiguration">
+    <option name="transferred" value="true" />
+  </component>
+</project>

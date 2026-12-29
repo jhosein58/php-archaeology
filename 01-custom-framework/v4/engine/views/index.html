@@ -1,0 +1,246 @@
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <style>
+        html, body{
+            padding: 0;
+            margin: 0;
+            width: 100%;
+            height: 100%;
+        }
+        .mt{
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            display: flex;
+            justify-content: center;
+            background-color: #8bc1c8;
+        }
+        .mt-msg{
+            position: absolute;
+            top: 45%;
+            font-family: Arial, serif;
+            font-size: 48px;
+            animation: ani1 1s infinite;
+        }
+        @keyframes ani1 {
+            from{
+                opacity: 10%;
+            }to{
+              opacity: 100%;
+           }
+
+        }
+        .rd{
+            display: none;
+        }
+        .dd{
+            display: none;
+        }
+        .ss{
+            display: block;
+        }
+        #gb{
+            margin: 24px;
+        }
+        .rrr{
+            margin: 4px;
+            padding: 8px;
+            font-size: 14px;
+            border-radius: 12px;
+            border: 0px solid black;
+            background-color: #b9cbec;
+        }
+        #pt{
+            margin: 4px;
+            padding: 12px;
+            background-color: #1a1b26;
+            border-radius: 12px;
+            color: white;
+            display: flex;
+            justify-content: center;
+            font-size: 24px;
+        }
+        #b1, #b2, #b3, #b4, #b5, #b6, #b7, #b8, #b9{
+            width: 64px;
+            height: 64px;
+            margin: 4px;
+            margin-right: 0px;
+            font-size: 24px;
+            border-radius: 12px;
+            border: 0px solid black;
+            background-color: #7aa2f7;
+        }
+    </style>
+    <script>
+
+            var conn = new WebSocket('ws://localhost:9000');
+            var room = 0;
+            var p = 1;
+            conn.onopen = function(e) {
+                document.getElementById("dsm").innerHTML = "در صف انتظار";
+            };
+
+            conn.onmessage = function(e) {
+                var data = JSON.parse(e.data)
+
+                if(data.type === 'client-conf'){
+                    document.getElementById('mt').classList.add("rd");
+                    document.getElementById('gb').classList.add("ss");
+
+                    room = data.room_id;
+                    p = data.player;
+
+                    if(data.p === data.player){
+                        document.getElementById('pt').innerHTML = 'نوبت شما است';
+                    }else{
+                        document.getElementById('pt').innerHTML = 'نوبت حریف است';
+                    }
+                }
+
+                if(data.type === 'gc'){
+                    document.getElementById('b1').innerHTML = data.b1;
+                    document.getElementById('b2').innerHTML = data.b2;
+                    document.getElementById('b3').innerHTML = data.b3;
+                    document.getElementById('b4').innerHTML = data.b4;
+                    document.getElementById('b5').innerHTML = data.b5;
+                    document.getElementById('b6').innerHTML = data.b6;
+                    document.getElementById('b7').innerHTML = data.b7;
+                    document.getElementById('b8').innerHTML = data.b8;
+                    document.getElementById('b9').innerHTML = data.b9;
+
+                    if(data.p === p){
+                        document.getElementById('pt').innerHTML = 'نوبت شما است';
+                    }else{
+                        document.getElementById('pt').innerHTML = 'نوبت حریف است';
+                    }
+                }
+            };
+
+    </script>
+</head>
+<body>
+<div class="mt" id="mt">
+<div class="mt-msg" id="dsm">
+در انتظار سرور
+</div>
+</div>
+
+
+<div id="gb" class="dd">
+    <p id="pt">
+        نوبت شما است
+    </p>
+    <br>
+    <button onclick="reset()" class="rrr">
+        ریست کردن بازی
+    </button>
+    <br>
+    <button id="b1" onclick="b1()">⁮⁮ ⁮⁮</button>
+    <button id="b2" onclick="b2()">⁮⁮ ⁮⁮</button>
+    <button id="b3" onclick="b3()">⁮⁮ ⁮⁮</button>
+    <br>
+    <button id="b4" onclick="b4()">⁮⁮ ⁮⁮</button>
+    <button id="b5" onclick="b5()">⁮⁮ ⁮⁮</button>
+    <button id="b6" onclick="b6()">⁮⁮ ⁮⁮</button>
+    <br>
+    <button id="b7" onclick="b7()">⁮⁮ ⁮⁮</button>
+    <button id="b8" onclick="b8()">⁮⁮ ⁮⁮</button>
+    <button id="b9" onclick="b9()">⁮⁮ ⁮⁮</button>
+</div>
+
+<script>
+    function b1(){
+        conn.send(JSON.stringify({
+            'type': 'game',
+            'num': 1,
+            'room_id': room,
+            'p': p
+            }
+        ));
+    }
+    function b2(){
+        conn.send(JSON.stringify({
+                'type': 'game',
+                'num': 2,
+                'room_id': room,
+                'p': p
+            }
+        ));
+    }
+    function b3(){
+        conn.send(JSON.stringify({
+                'type': 'game',
+                'num': 3,
+                'room_id': room,
+                'p': p
+            }
+        ));
+    }
+    function b4(){
+        conn.send(JSON.stringify({
+                'type': 'game',
+                'num': 4,
+                'room_id': room,
+                'p': p
+            }
+        ));
+    }
+    function b5(){
+        conn.send(JSON.stringify({
+                'type': 'game',
+                'num': 5,
+                'room_id': room,
+                'p': p
+            }
+        ));
+    }
+    function b6(){
+        conn.send(JSON.stringify({
+                'type': 'game',
+                'num': 6,
+                'room_id': room,
+                'p': p
+            }
+        ));
+    }
+    function b7(){
+        conn.send(JSON.stringify({
+                'type': 'game',
+                'num': 7,
+                'room_id': room,
+                'p': p
+            }
+        ));
+    }
+    function b8(){
+        conn.send(JSON.stringify({
+                'type': 'game',
+                'num': 8,
+                'room_id': room,
+                'p': p
+            }
+        ));
+    }
+    function b9(){
+        conn.send(JSON.stringify({
+                'type': 'game',
+                'num': 9,
+                'room_id': room,
+                'p': p
+            }
+        ));
+    }
+
+    function reset(){
+        conn.send(JSON.stringify({
+                'type': 'reset',
+                'room_id': room,
+            }
+        ));
+    }
+</script>
+</body>
+</html>

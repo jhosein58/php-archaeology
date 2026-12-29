@@ -1,0 +1,9 @@
+{
+    "version": 1.0,
+    "packageName": "Nebu\/NebuMath",
+    "psr-4": {
+        "NebuMath\\": "src\/NebuMath"
+    },
+    "require": [
+    ]
+}

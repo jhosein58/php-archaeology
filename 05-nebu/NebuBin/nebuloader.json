@@ -1,0 +1,9 @@
+{
+    "version": 1.0,
+    "packageName": "Nebu\/NebuBin",
+    "psr-4": {
+        "NebuBin\\": "src\/NebuBin"
+    },
+    "require": [
+    ]
+}

@@ -1,0 +1,19 @@
+{
+    "name": "jhosein58/engine",
+    "autoload": {
+        "psr-4": {
+            "Jhosein58\\Engine\\": "core/"
+        }
+    },
+    "authors": [
+        {
+            "name": "jhosein58",
+            "email": "jhosein58@gmail.com"
+        }
+    ],
+    "require": {
+        "firebase/php-jwt": "^6.10",
+        "rmccue/requests": "^2.0",
+        "cboden/ratchet": "^0.4.4"
+    }
+}

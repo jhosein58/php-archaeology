@@ -1,0 +1,8 @@
+{
+    "packageName": "Nebu\/HelloWorld",
+    "psr-4": {
+        "NebuCli\\": "src/NebuCli"
+    },
+    "require": [
+    ]
+}

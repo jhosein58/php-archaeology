@@ -1,0 +1,14 @@
+<script>
+async function users() {
+    let response = await fetch('http://localhost/keepUP.php');
+    return response;
+};
+
+ setInterval(function (){
+        users().then(data => data.json()).then(res => {
+            if(res === 1){
+                location.reload(); 
+            }
+        })
+    }, 1000);
+</script>

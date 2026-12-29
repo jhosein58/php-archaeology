@@ -1,0 +1,89 @@
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+        }
+        html, body{
+            width: 100%;
+            height: 100%;
+            overflow-x: hidden;
+        }
+        #dcon{
+            width: 100%;
+            position: fixed;
+            bottom: 0;
+            padding: 8px;
+            display: flex;
+            justify-content: center;
+        }
+        .txtin, .sendbtn{
+            font-size: 14px;
+            font-family: Arial, serif;
+            padding: 6px;
+        }
+        .txtin{
+            width: 60%;
+        }
+        .sendbtn{
+            margin-left: 6px;
+        }
+        #dmsg{
+            width: 100%;
+            height: 100%;
+            overflow-x: hidden;
+            overflow-y: scroll;
+            padding-bottom: 48px;
+        }
+        .ms{
+            display: flex;
+            justify-content: flex-end;
+        }
+        .mr{
+            display: flex;
+            justify-content: flex-start;
+        }
+        .pms, .pmr{
+            margin: 12px;
+            padding: 12px;
+            font-family: Arial, serif;
+            font-size: 16px;
+            border-radius: 6px;
+            background-color: #d8d8d8;
+        }
+        .pms{
+            background-color: #7aa2f7;
+        }
+    </style>
+    <script>
+        let conn = new WebSocket('ws://ahmadi-team.ir:12345')
+        conn.onmessage = (e) => {
+            document.getElementById("dmsg").innerHTML += '<div class="mr"><p  class="pmr">' + e.data + '</p></div>';
+            var objDiv = document.getElementById("dmsg");
+            objDiv.scrollTop = objDiv.scrollHeight + 48;
+        };
+    </script>
+</head>
+<body>
+<div id="dmsg">
+</div>
+<div id="dcon">
+    <input type="text" class="txtin" id="ttt">
+    <button class="sendbtn" onclick="send()">
+        send
+    </button>
+</div>
+<script>
+    function send(){
+        document.getElementById("dmsg").innerHTML += '<div class="ms"><p  class="pms">' + document.getElementById("ttt").value + '</p></div>';
+        conn.send(document.getElementById("ttt").value);
+        document.getElementById("ttt").value = '';
+        var objDiv = document.getElementById("dmsg");
+        objDiv.scrollTop = objDiv.scrollHeight + 48;
+    }
+</script>
+</body>
+</html>

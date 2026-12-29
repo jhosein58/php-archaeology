@@ -1,0 +1,13 @@
+{
+    "version": 1.0,
+    "packageName": "Nebu\/NebuWave",
+    "psr-4": {
+        "NebuWave\\": "src\/NebuWave"
+    },
+    "require": [
+        "NebuMath",
+        "NebuBin",
+        "NebuWav",
+        "NebuUtil"
+    ]
+}

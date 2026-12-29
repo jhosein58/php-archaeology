@@ -1,0 +1,91 @@
+<html>
+<head>
+    <script>
+        let conn = new WebSocket('ws://192.168.1.70:9000');
+        conn.onmessage = function(e) {
+            document.getElementById('da').innerHTML += '<div id="res-con"><p class="res">' + e.data + '</p></div>';
+        };
+
+    </script>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <style>
+        *{
+            font-family: Arial, serif
+        }
+        html, body{
+            margin: 0;
+            padding: 0;
+            overflow-x: hidden;
+        }
+        .msg{
+            overflow-x: hidden;
+            position: fixed;
+            width: 100%;
+            display: flex;
+            bottom: 0;
+            margin: 6px;
+        }
+        input{
+            padding: 4px;
+            font-size: 14px;
+            width: 60%;
+        }
+        button{
+            width: 39%;
+            font-size: 14px;
+            margin-left: 3px;
+        }
+        #da{
+            padding-bottom: 48px;
+            width: 100%;
+            height: 100%;
+            overflow-y: scroll;
+        }
+        .send{
+            background-color: #a1ed9f;
+            margin: 8px;
+            padding: 12px;
+            border-radius: 4px;
+            font-size: 14px;
+            width: fit-content;
+        }
+        .res{
+            background-color: #dadada;
+            margin: 8px;
+            padding: 12px;
+            border-radius: 4px;
+            font-size: 14px;
+            width: fit-content;
+        }
+        #res-con{
+            display: flex;
+            width: 100%;
+            justify-content: start;
+        }
+        #send-con{
+            display: flex;
+            width: 100%;
+            justify-content: end;
+        }
+    </style>
+</head>
+<body>
+<div id="da">
+</div>
+<div class="msg">
+    <input type="text" id="in">
+    <button onclick="sendmsg()">
+        ارسال پیام از طریق وب سوکت
+    </button>
+</div>
+<script>
+    function sendmsg(){
+        conn.send(document.getElementById('in').value);
+        document.getElementById('da').innerHTML += '<div id="send-con"><p class="send">' + document.getElementById('in').value + '</p></div>';
+        document.getElementById('in').value = '';
+    }
+</script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module type="WEB_MODULE" version="4">
+  <component name="NewModuleRootManager">
+    <content url="file://$MODULE_DIR$">
+      <sourceFolder url="file://$MODULE_DIR$/Core" isTestSource="false" packagePrefix="Core\" />
+      <sourceFolder url="file://$MODULE_DIR$/Lava/." isTestSource="false" packagePrefix="Lava\" />
+      <excludeFolder url="file://$MODULE_DIR$/Lava/vendor/cboden/ratchet" />
+      <excludeFolder url="file://$MODULE_DIR$/Lava/vendor/composer" />
+      <excludeFolder url="file://$MODULE_DIR$/Lava/vendor/evenement/evenement" />
+      <excludeFolder url="file://$MODULE_DIR$/Lava/vendor/guzzlehttp/psr7" />
+      <excludeFolder url="file://$MODULE_DIR$/Lava/vendor/psr/http-factory" />
+      <excludeFolder url="file://$MODULE_DIR$/Lava/vendor/psr/http-message" />
+      <excludeFolder url="file://$MODULE_DIR$/Lava/vendor/ralouphie/getallheaders" />
+      <excludeFolder url="file://$MODULE_DIR$/Lava/vendor/ratchet/rfc6455" />
+      <excludeFolder url="file://$MODULE_DIR$/Lava/vendor/react/cache" />
+      <excludeFolder url="file://$MODULE_DIR$/Lava/vendor/react/dns" />
+      <excludeFolder url="file://$MODULE_DIR$/Lava/vendor/react/event-loop" />
+      <excludeFolder url="file://$MODULE_DIR$/Lava/vendor/react/promise" />
+      <excludeFolder url="file://$MODULE_DIR$/Lava/vendor/react/socket" />
+      <excludeFolder url="file://$MODULE_DIR$/Lava/vendor/react/stream" />
+      <excludeFolder url="file://$MODULE_DIR$/Lava/vendor/rmccue/requests" />
+      <excludeFolder url="file://$MODULE_DIR$/Lava/vendor/symfony/deprecation-contracts" />
+      <excludeFolder url="file://$MODULE_DIR$/Lava/vendor/symfony/http-foundation" />
+      <excludeFolder url="file://$MODULE_DIR$/Lava/vendor/symfony/polyfill-mbstring" />
+      <excludeFolder url="file://$MODULE_DIR$/Lava/vendor/symfony/polyfill-php83" />
+      <excludeFolder url="file://$MODULE_DIR$/Lava/vendor/symfony/routing" />
+      <excludeFolder url="file://$MODULE_DIR$/Lava/vendor/firebase/php-jwt" />
+    </content>
+    <orderEntry type="inheritedJdk" />
+    <orderEntry type="sourceFolder" forTests="false" />
+  </component>
+</module>
